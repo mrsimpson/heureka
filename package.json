@@ -9,8 +9,8 @@
     "prepare": "lernapps hooks"
   },
   "devDependencies": {
-    "@lernapps/app-templates": "github:lernapps/app-templates#64b3c88cf7ca9772d979e16bc36ee3b249c283bb",
-    "@lernapps/tooling": "github:lernapps/tooling#07937ac2cb38a90a5d436b05e73d75645996076c",
+    "@lernapps/app-templates": "github:lernapps/app-templates#316bb1deae5bedde50eae43ef2a8934aedb3b764",
+    "@lernapps/tooling": "github:lernapps/tooling#264bb730876728af34a7db39e7d88e4d01fedaac",
     "typescript": "6.0.3",
     "vite-plus": "1.0.0",
     "vue-tsc": "3.3.11"
